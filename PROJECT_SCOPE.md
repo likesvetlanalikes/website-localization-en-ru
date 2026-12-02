@@ -1,77 +1,49 @@
 # Project Scope
 
-## 1. Project Overview
+# Website Analysis
 
-- **Project Name:** Website Localization & Automated QA Testing
-- **Project Type:** Independent Portfolio Project
-- **Project Owner:** Sviatlana Likhachova
-- **Source Language:** English
-- **Target Language:** Russian
-- **Project Status:** In Progress
+## 1. General Information
 
-## 2. Project Objective
+- Website: DriveTanks
+- Analyst: Sviatlana Likhachova
+- Source Language: English
+- Target Language: Russian
+- Analysis Status: In Progress
 
-The objective of this project is to demonstrate
-practical skills in English-to-Russian website
-localization, linguistic quality assurance,
-web development, manual testing, and automated
-testing using Java and Selenium WebDriver.
+## 2. Website Purpose
 
-## 3. Scope of Work
+The primary purpose of the website is to
+present historical military experiences,
+provide information about available services,
+and enable visitors to explore the company's
+activities and museum exhibits.
 
-### Localization
+## 3. Target Audience
 
-- Website content analysis
-- Terminology research
-- English-to-Russian translation
-- Linguistic quality assessment
-- Cultural and stylistic adaptation
+The potential target audience includes:
 
-### Web Development
+- Military history enthusiasts
+- Museum visitors
+- Domestic and international tourists
+- Russian-speaking visitors interested in
+  historical military exhibitions
 
-- HTML and CSS implementation
-- Language switching functionality
-- Responsive web design
+## 4. Website Structure
 
-### Manual Quality Assurance
+The website contains the following UI components:
 
-- Functional and visual testing
-- Test case design
-- Bug reporting
-- Regression testing
-
-### Automated Quality Assurance
-
-- Automated UI testing
-- XPath and CSS selector implementation
-- Automated localization verification
-- Automated regression testing
-- Automated test execution and reporting
-
-### Project Management
-
-- Project planning
-- Requirements documentation
-- Task tracking
-- Quality control
-- Project documentation
-
-## 4. Tools and Technologies
-
-- GitHub
-- GitHub Pages
-- GitHub Projects
-- GitHub Actions
-- HTML5
-- CSS3
-- JavaScript (if required)
-- Chrome DevTools
-- Markdown
-- Java
-- Selenium WebDriver
-- TestNG
-- Maven
-- IntelliJ IDEA
+- Header
+- Main navigation menu
+- Homepage
+- Promotional banners
+- Image carousel
+- Content sections
+- Call-to-action buttons
+- Search functionality
+- Customer support chat
+- Footer
+- Social media links
+- Contact information
 
 ## 5. Expected Deliverables
 
